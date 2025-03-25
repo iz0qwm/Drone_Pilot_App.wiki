@@ -13,3 +13,10 @@
 <p><span style="font-family: Arial, Helvetica, sans-serif; font-size: 16px;">Pi&ugrave; in basso ancora, c&apos;&egrave; <strong>un avviso sull&apos;altezza massima, in categoria Open</strong>, che si dovr&agrave; rispettare con il volo del proprio UAS.&nbsp;</span></p>
 <p><span style="font-family: Arial, Helvetica, sans-serif; font-size: 16px;">Ricordo per&ograve;, che il sito ufficiale da consultare &egrave; sempre e solo <a href="http://www.d-flight.it/">http://www.d-flight.it/</a></span></p>
 <p><br><br></p>
+<p><span style="font-size: 18px; font-family: Arial, Helvetica, sans-serif;"><strong>Inizio volo</strong></span></p>
+<img src="https://www.kwos.org/appoggio/droni/dronepilotapp/stato_in_volo_nochat.jpeg" style="float: right; " width="20%" height="20%">
+<p><span style="font-size: 16px; font-family: Arial, Helvetica, sans-serif;">Per dichiarare la propria presenza sulla mappa e quindi per dire agli altri che si sta iniziando un volo, bisogna inserire il nome del proprio drone (&egrave; solo un campo di testo breve) e premere su <strong>Inizio volo.</strong></span></p>
+<p><span style="font-size: 16px; font-family: Arial, Helvetica, sans-serif;">Dopo qualche secondo dovrebbe apparire un Marker con una etichetta come in figura, che identifica la vostra posizione e la decisione di non voler ricevere messaggi via Chat.</span></p>
+<p><span style="font-size: 16px; font-family: Arial, Helvetica, sans-serif;">Se invece, attiverete il flag &quot;<strong>Disponibile per Chat</strong>&quot;, la descrizione del marker sar&agrave; come nell&apos;altra figura e se qualcuno vi cliccher&agrave; sopra, vi potr&agrave; inviare un messaggio diretto.</span></p>
+<img src="https://www.kwos.org/appoggio/droni/dronepilotapp/stato_in_volo_chat.jpeg" style="float: right; " width="20%" height="20%">
+<p><span style="font-size: 16px; font-family: Arial, Helvetica, sans-serif;">&nbsp;</span><br><br></p>
