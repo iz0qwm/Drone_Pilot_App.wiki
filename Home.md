@@ -1,10 +1,10 @@
 # Istruzioni per l&apos;utilizzo della Drone Pilot App
 ## Registrazione
 <p><img src="https://www.kwos.org/appoggio/droni/dronepilotapp/registrazione.jpeg" style="float: left;" width="20%" height="20%" ><span style="font-family: Arial, Helvetica, sans-serif;">Per registrarsi bisogna compilare tutti i campi: Nome, email e password.</span></p>
-<p><span style="font-family: Arial, Helvetica, sans-serif;">**Attenzione**: al momento non esiste un sistema per recuperare la password se non cancellando l&apos;utente da sistema, quindi cerca di utilizzarne una che ti ricorderai. Non c&apos;&egrave; controllo sulla complessit&agrave; della password.</span><br><br><br><span style="font-family: Arial, Helvetica, sans-serif; font-size: 18px;"><strong>Login</strong></span></p>
+<p><span style="font-family: Arial, Helvetica, sans-serif;">**Attenzione**: al momento non esiste un sistema per recuperare la password se non cancellando l&apos;utente da sistema, quindi cerca di utilizzarne una che ti ricorderai. Non c&apos;&egrave; controllo sulla complessit&agrave; della password.</span><br><br><br><span style="font-family: Arial, Helvetica, sans-serif; font-size: 18px;">## Login</span></p>
 <p><span style="font-family: Arial, Helvetica, sans-serif; font-size: 16px;">I successivi login non necessiteranno pi&ugrave; dell&apos;inserimento del nome, baster&agrave; quindi inserire solo email e password.</span></p>
 <p><img src="https://www.kwos.org/appoggio/droni/dronepilotapp/schermata_principale.jpeg" style="float: right; " width="20%" height="20%"><br></p>
-<p><span style="font-family: Arial, Helvetica, sans-serif; font-size: 18px;"><strong>La schermata principale</strong></span></p>
+<p><span style="font-family: Arial, Helvetica, sans-serif; font-size: 18px;">## La schermata principale</span></p>
 <p><span style="font-family: Arial, Helvetica, sans-serif; font-size: 16px;">L&apos;applicazione, come principale obiettivo ha quello di far vedere la propria presenza sul territorio ad altri piloti remoti di UAS.</span></p>
 <p><span style="font-family: Arial, Helvetica, sans-serif; font-size: 16px;">E&apos; per questo che si osserva una mappa al centro della schermata.&nbsp;</span></p>
 <p><span style="font-family: Arial, Helvetica, sans-serif; font-size: 16px;">Sotto la mappa appariranno i messaggi inviati da altri piloti se, durante il volo, avrete dato l&apos;autorizzazione a chattare, utilizzando il flag &quot;<strong><em>Disponibile per chat</em></strong>&quot;.</span></p>
