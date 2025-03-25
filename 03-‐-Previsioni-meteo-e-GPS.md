@@ -14,4 +14,10 @@ Più in basso nella pagina, sono presenti i meteogrammi, dedicati alla zona in c
 I nostri UAS stabilizzati, utilizzano un ricevitore GPS per rimanere stabili in aria e per percorrere la giusta traiettoria.<br>
 Per questo motivo, è importante sapere se la ricezione GPS nel luogo in cui vi trovate, è ottimale per farlo volare.<br><br>
 
-Per poter informare il pilota su 
+L'applicazione utilizza due modalità per capire se vi è ricezione GPS ottimale per effettuare il volo:<br>
+* ricezione GPS dello smartphone su cui viene eseguita
+* controllo del numero di elettroni nella ionosfera
+
+Ovviamente lo smartphone sarà sempre con voi durante il volo, quindi se lui non riuscirà a fare il fix, si presuppone che anche il vostro drone possa avere dei problemi<br><br>
+
+Il **Total Electron Count** invece, è un metodo, molto più avanzato e preciso rispetto al generico **Indice Kp**, noto a tutti i dronisti, 
