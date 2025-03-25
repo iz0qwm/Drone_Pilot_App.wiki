@@ -8,4 +8,4 @@
 <p><span style="font-family: Arial, Helvetica, sans-serif; font-size: 16px;">L&apos;applicazione, come principale obiettivo ha quello di far vedere la propria presenza sul territorio ad altri piloti remoti di UAS.</span></p>
 <p><span style="font-family: Arial, Helvetica, sans-serif; font-size: 16px;">E&apos; per questo che si osserva una mappa al centro della schermata.&nbsp;</span></p>
 <p><span style="font-family: Arial, Helvetica, sans-serif; font-size: 16px;">Sotto la mappa appariranno i messaggi inviati da altri piloti se, durante il volo, avrete dato l&apos;autorizzazione a chattare, utilizzando il flag &quot;<strong><em>Disponibile per chat</em></strong>&quot;.</span></p>
-<p><span style="font-family: Arial, Helvetica, sans-serif; font-size: 16px;">Pi&ugrave; in basso, oltre al&nbsp;</span></p>
+<p><span style="font-family: Arial, Helvetica, sans-serif; font-size: 16px;">Pi&ugrave; in basso, oltre alla possibilit&nbsp;</span></p>
