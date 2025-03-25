@@ -20,4 +20,6 @@ L'applicazione utilizza due modalità per capire se vi è ricezione GPS ottimale
 
 Ovviamente lo smartphone sarà sempre con voi durante il volo, quindi se lui non riuscirà a fare il fix, si presuppone che anche il vostro drone possa avere dei problemi<br><br>
 
-Il **Total Electron Count** invece, è un metodo, molto più avanzato e preciso rispetto al generico **Indice Kp**, noto a tutti i dronisti, 
+Il **Total Electron Count** invece, è un metodo, molto più avanzato e preciso rispetto al generico **Indice Kp**, noto a tutti i dronisti, per determinare gli errori di precisione nel rilevamento della posizione a causa di forti tempeste solari e geomagnetiche.<br>
+Per maggiori informazioni potete consultare il sito di [IONORING](http://ionos.ingv.it/ionoring/ionoring.htm) o [INGV](https://www.ingv.it/ricerca/seminari/archivio-seminari/3352-osservazione-e-studio-delle-scintillazioni-ionosferiche)
+
