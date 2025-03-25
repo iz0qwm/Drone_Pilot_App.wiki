@@ -15,3 +15,9 @@ Si possono leggere le informazioni riguardanti l'App, il suo funzionamento e inf
 <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/impostazioni.jpeg" width="30%" height="30%">
 <br>
 Al momento, l'unica impostazione che è possibile modificare, è il **Nome del pilota**.
+
+## Piloti con UAS in volo
+
+<img src="https://www.kwos.org/appoggio/droni/dronepilotapp/lista_piloti.jpeg" width="30%" height="30%">
+<br>
+
