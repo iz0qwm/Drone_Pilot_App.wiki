@@ -8,6 +8,15 @@ Questa applicazione consente ai piloti di droni di:
 - 🌦️ Consultare le condizioni meteo e delle costellazioni GNSS aggiornate
 - 📍 Inserire e consultare gli spot di volo
 
+## ⚙️ Requisiti
+
+- Browser: **Chrome**, **Firefox**, **Safari** (ultime versioni)
+- Oppure Android se scarichi l'Apk
+- Connessione a Internet
+- Account registrato su **DronePilotApp**
+- Permessi di **localizzazione** attivati, permessi di **notifica** attivati 
+
+
 
 ## Registrazione
 <center><img src="https://www.kwos.org/appoggio/droni/dronepilotapp/registrazione.jpeg" style="float: center;" width="30%" height="30%" ></center>
