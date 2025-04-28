@@ -16,6 +16,15 @@ Questa applicazione consente ai piloti di droni di:
 - Account registrato su **DronePilotApp**
 - Permessi di **localizzazione** attivati, permessi di **notifica** attivati 
 
+## 🚀 Come accedere
+
+Puoi scaricare l'App per Android da qui: https://github.com/iz0qwm/Drone_Pilot_App/
+
+La Web App è accessibile tramite il browser all’indirizzo:
+
+```
+https://tuo-dominio-webapp.firebaseapp.com
+```
 
 
 ## Registrazione
