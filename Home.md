@@ -18,20 +18,10 @@ Questa applicazione consente ai piloti di droni di:
 
 ## 🚀 Come accedere
 
-Puoi scaricare l'App per Android da qui: https://github.com/iz0qwm/Drone_Pilot_App/
+Puoi scaricare l'App per Android da qui: https://github.com/iz0qwm/Drone_Pilot_App/releases
 
-La Web App è accessibile tramite il browser all’indirizzo:
-
-```
-https://tuo-dominio-webapp.firebaseapp.com
-```
+La Web App è accessibile tramite il browser all’indirizzo: https://tutto-sui-droni-community.web.app/
 
 
-## Registrazione
-<center><img src="https://www.kwos.org/appoggio/droni/dronepilotapp/registrazione.jpeg" style="float: center;" width="30%" height="30%" ></center>
-Per registrarsi bisogna compilare tutti i campi: **Nome, email e password**.
-**Attenzione**: al momento non esiste un sistema per recuperare la password se non cancellando l&apos;utente da sistema, quindi cerca di utilizzarne una che ti ricorderai. Non c&apos;&egrave; controllo sulla complessit&agrave; della password.
 
-## Login
-_I successivi login non necessiteranno pi&ugrave; dell&apos;inserimento del nome, baster&agrave; quindi inserire solo email e password._
 
