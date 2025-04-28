@@ -1,4 +1,13 @@
-# Istruzioni per l&apos;utilizzo della Drone Pilot App
+# 📖 DronePilot App e Web App - Manuale Utente
+
+Benvenuto nella documentazione ufficiale della **DronePilot Web App**!  
+Questa applicazione consente ai piloti di droni di:
+- 🗺️ Visualizzare la propria posizione e quella degli altri piloti
+- 🚁 Visualizzare i droni rilevati tramite OpenDroneID
+- 💬 Chattare in tempo reale tra piloti
+- 🌦️ Consultare le condizioni meteo aggiornate
+
+
 ## Registrazione
 <center><img src="https://www.kwos.org/appoggio/droni/dronepilotapp/registrazione.jpeg" style="float: center;" width="30%" height="30%" ></center>
 Per registrarsi bisogna compilare tutti i campi: **Nome, email e password**.
