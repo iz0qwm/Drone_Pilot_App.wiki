@@ -1,11 +1,12 @@
 # 📖 DronePilot App e Web App - Manuale Utente
 
-Benvenuto nella documentazione ufficiale della **DronePilot Web App**!  
+Benvenuto nella documentazione ufficiale della **DronePilot App e Web App**!  
 Questa applicazione consente ai piloti di droni di:
 - 🗺️ Visualizzare la propria posizione e quella degli altri piloti
 - 🚁 Visualizzare i droni rilevati tramite OpenDroneID
 - 💬 Chattare in tempo reale tra piloti
-- 🌦️ Consultare le condizioni meteo aggiornate
+- 🌦️ Consultare le condizioni meteo e delle costellazioni GNSS aggiornate
+- 📍 Inserire e consultare gli spot di volo
 
 
 ## Registrazione
