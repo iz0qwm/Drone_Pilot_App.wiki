@@ -1,7 +1,8 @@
 ## Registrazione
 <p align="center"><img src="https://www.kwos.org/appoggio/droni/dronepilotapp/registrazione.jpeg" width="30%" height="30%" ></p>
-Per registrarsi bisogna compilare tutti i campi: **Nome, email e password**.
-**Attenzione**: al momento non esiste un sistema per recuperare la password se non cancellando l&apos;utente da sistema, quindi cerca di utilizzarne una che ti ricorderai. Non c&apos;&egrave; controllo sulla complessit&agrave; della password.
+Per registrarsi bisogna compilare tutti i campi: **Nome, email e password**. 
+L'email deve essere valida e la password di una lunghezza maggiore di 6 caratteri.
+
 
 ## Login
 _I successivi login non necessiteranno pi&ugrave; dell&apos;inserimento del nome, baster&agrave; quindi inserire solo email e password._
