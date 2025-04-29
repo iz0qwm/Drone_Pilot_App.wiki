@@ -7,7 +7,7 @@ L'oggetto principale è una mappa su cui verranno:
 
 Nella schermata principale:
 
-- vedrai quanti **utenti **saranno **connessi **all'applicazione
+- vedrai quanti **utenti saranno connessi** all'applicazione
 - vedrai quanti **utenti saranno nella group chat** (Nota: _chi entra dal web è sempre nella group chat_)
 - apparirà una _scritta di Alert_ nel caso vi fosse _un altro pilota di droni nel range di 1Km dalla tua posizione_.
 - leggerai **l'altezza massima a cui potrai far volare il tuo drone in Open Category.**
