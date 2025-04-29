@@ -5,11 +5,14 @@ L'oggetto principale è una mappa su cui verranno:
 - visualizzati tutti i **piloti registrati** che hanno lo stato **In volo**
 - visualizzate le **traiettorie** dei droni che sono in volo o che hanno effettuato un volo
 
-In basso, subito sopra il tasto di Logout, vi sarà **l'altezza massima a cui potrai far volare il tuo drone in Open Category.**
+Nella schermata principale:
+
+- vedrai quanti **utenti **saranno **connessi **all'applicazione
+- vedrai quanti **utenti saranno nella group chat** (Nota: _chi entra dal web è sempre nella group chat_)
+- apparirà una _scritta di Alert_ nel caso vi fosse _un altro pilota di droni nel range di 1Km dalla tua posizione_.
+- leggerai **l'altezza massima a cui potrai far volare il tuo drone in Open Category.**
 
 _NB: questa informazione viene presa dal sito d-flight.it ma prima di far volare il drone devi comunque consultarlo_
-
-Subito sopra apparirà anche una _scritta di Alert_ nel caso vi fosse _un altro pilota di droni nel range di 1Km dalla tua posizione_.
 
 <p align="center">
   <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/schermata_principale_new.jpeg" alt="Prima pagina" width="30%" height="30%" >
