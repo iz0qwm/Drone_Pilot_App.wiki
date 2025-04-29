@@ -8,3 +8,5 @@ L'email deve essere valida e la password di una lunghezza maggiore di 6 caratter
 
 ## Login
 _I successivi login non necessiteranno pi&ugrave; dell&apos;inserimento del nome, baster&agrave; quindi inserire solo email e password._
+
+**Nome, email e password** 
