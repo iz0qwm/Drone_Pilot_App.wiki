@@ -3,7 +3,10 @@
 L'oggetto principale è una mappa su cui verranno:
 
 - visualizzati tutti i **piloti registrati** con posizione aggiornata
-- Visualizzate le **traiettorie** dei droni nel tempo
+- visualizzate le **traiettorie** dei droni nel tempo
+
+In alto c'è un campo in cui dovrai inserire il nome del drone che utilizzerai.
+La tua posizione sulla mappa non sarà presente fino a quando non premerai sul tasto **Inizio volo** e rimarrà tale fino a quando non verrà premuto il tasto **Fine volo**
 
 <p align="center">
   <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/schermata_principale_new.jpeg" alt="Prima pagina" width="30%" height="30%" >
