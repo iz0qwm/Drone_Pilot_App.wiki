@@ -11,7 +11,7 @@ Questa applicazione consente ai piloti di droni di:
 ## ⚙️ Requisiti
 
 - Browser: **Chrome**, **Firefox**, **Safari** (ultime versioni)
-- Oppure Android se scarichi l'Apk
+- Oppure **Android** se scarichi l'Apk
 - Connessione a Internet
 - Account registrato su **DronePilotApp**
 - Permessi di **localizzazione** attivati, permessi di **notifica** attivati 
