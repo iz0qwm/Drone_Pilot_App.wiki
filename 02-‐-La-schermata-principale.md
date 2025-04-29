@@ -9,6 +9,7 @@ In basso, subito sopra il tasto di Logout, vi sarà **l'altezza massima a cui po
 
 _NB: questa informazione viene presa dal sito d-flight.it ma prima di far volare il drone devi comunque consultarlo_
 
+Subito sopra apparirà anche una _scritta di Alert_ nel caso vi fosse _un altro pilota di droni nel range di 1Km dalla tua posizione_.
 
 <p align="center">
   <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/schermata_principale_new.jpeg" alt="Prima pagina" width="30%" height="30%" >
@@ -31,4 +32,11 @@ La tua icona cambierà marker e la InfoWindow mostrerà il tuo stato.
 
 <p align="center">
   <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/involo_chat_new.jpeg" alt="Prima pagina" width="30%" height="30%" >
+</p>
+
+A questo punto, _chi vorrà inviarti un messaggio potrà farlo cliccando sulla InfoWindow del marker_.
+gli si aprirà una finestra di chat.
+
+<p align="center">
+  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/direct_chat_new.jpeg" alt="Prima pagina" width="30%" height="30%" >
 </p>
