@@ -2,7 +2,7 @@
 
 L'oggetto principale è una mappa su cui verranno:
 
-- visualizzati tutti i **piloti registrati** con posizione aggiornata
+- visualizzati tutti i **piloti registrati** che hanno lo stato **In volo**
 - visualizzate le **traiettorie** dei droni nel tempo
 
 <p align="center">
