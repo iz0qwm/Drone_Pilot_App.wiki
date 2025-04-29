@@ -35,8 +35,18 @@ La tua icona cambierà marker e la InfoWindow mostrerà il tuo stato.
 </p>
 
 A questo punto, _chi vorrà inviarti un messaggio potrà farlo cliccando sulla InfoWindow del marker_.
-gli si aprirà una finestra di chat.
+
+Gli si aprirà una finestra di chat.
 
 <p align="center">
   <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/direct_chat_new.jpeg" alt="Prima pagina" width="30%" height="30%" >
+</p>
+
+Se sarai nella schermata principale, avrai una notifica di messaggio ricevuto, sia di sistema che sulla schermata principale.
+
+Per leggere il messaggio ed aprire la chat, devi cliccare sul messaggio che vedi sotto la mappa.
+
+<p align="center">
+  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/direct_chat_received_new.jpeg" alt="Prima pagina" width="30%" height="30%" >
+<img src="https://www.kwos.org/appoggio/droni/dronepilotapp/direct_chat_received_note_new.jpeg" alt="Prima pagina" width="30%" height="30%" >
 </p>
