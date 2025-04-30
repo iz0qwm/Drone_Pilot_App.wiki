@@ -1,7 +1,7 @@
 ## Situazione meteorologica
 
 Cliccando sul tasto **Meteo e GPS** si aprirà una schermata come quella che vedete qui sotto.
-<br><br>
+
 <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/meteo_attuale_new.jpeg" width="30%" height="30%">
 <br>
 Non è possibile selezionare un altro luogo per le previsioni. Saranno disponibili solo quelle del luogo in cui vi trovate.
