@@ -2,8 +2,10 @@
 
 Cliccando sul tasto **Meteo e GPS** si aprirà una schermata come quella che vedete qui sotto.
 
-<img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/meteo_attuale_new.jpeg" width="30%" height="30%">
-<br>
+<p align="center">
+  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/meteo_attuale_new.jpeg" alt="Prima pagina" width="30%" height="30%" >
+</p>
+
 Non è possibile selezionare un altro luogo per le previsioni. Saranno disponibili solo quelle del luogo in cui vi trovate.
 
 Le informazioni meteorologiche vengono prelevate dal sito [MeteoBlue](https://www.meteoblue.com/)<br>
