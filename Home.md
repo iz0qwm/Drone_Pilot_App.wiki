@@ -3,8 +3,9 @@
 Benvenuto nella documentazione ufficiale della **DronePilot App e Web App**!  
 Questa applicazione consente ai piloti di droni di:
 - 🗺️ Visualizzare la propria posizione e quella degli altri piloti
-- 🚁 Visualizzare i droni rilevati tramite OpenDroneID
-- 💬 Chattare in tempo reale tra piloti
+- 🚁 Visualizzare e ricevere i droni rilevati tramite OpenDroneID
+- 💬 Inviare messaggi diretti tra piloti
+- 💬 Chattare in tempo reale in una stanza di gruppo
 - 🌦️ Consultare le condizioni meteo e delle costellazioni GNSS aggiornate
 - 📍 Inserire e consultare gli spot di volo
 
