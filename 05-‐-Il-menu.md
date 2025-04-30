@@ -12,6 +12,14 @@ Nella schermata **Piloti attivi** sono presenti i piloti con UAS in volo, quindi
   <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/piloti_attivi_new.jpeg" alt="Prima pagina" width="30%" height="30%" >
 </p>
 
+## ⚙️ Impostazioni
+
+La pagina delle **Impostazioni** viene descritta in un'altra sezione del manuale.
+<p align="center">
+  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/impostazioni_new.jpeg" alt="Prima pagina" width="30%" height="30%" >
+</p>
+
+
 ## ℹ️ Informazioni
 
 Si possono leggere le informazioni riguardanti l'App, il suo funzionamento e informazioni riguardanti la privacy e la detenzione dei dati.
@@ -19,11 +27,7 @@ Si possono leggere le informazioni riguardanti l'App, il suo funzionamento e inf
   <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/informazioni_new.jpeg" alt="Prima pagina" width="30%" height="30%" >
 </p>
 
-## ⚙️ Impostazioni
 
-<img src="https://www.kwos.org/appoggio/droni/dronepilotapp/impostazioni.jpeg" width="30%" height="30%">
-<br>
-Al momento, l'unica impostazione che è possibile modificare, è il **Nome del pilota**.
+## 💬 Group chat
 
-
-
+La pagina della **Group chat** viene descritta in un'altra sezione del manuale.
