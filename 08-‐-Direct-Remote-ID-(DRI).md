@@ -32,3 +32,13 @@ In questo modo i ricevitori che sono abilitati nel tuo telefono, inizieranno a c
   <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/impostazioni_new.jpeg" alt="Prima pagina" width="30%" height="30%" >
 </p>
 
+## 🚁 Cosa si vede sulla mappa
+
+Sulla mappa si vedranno tutti i droni da te ricevuti e si traccerà la traiettoria finché la ricezione del tuo telefono ascolterà il DRI.
+
+Se ci sarà un volo dello stesso drone dopo un'ora dal precedente, verrà considerato un secondo volo 
+
+<p align="center">
+  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/dri_01.jpeg" alt="Prima pagina" width="30%" height="30%" >
+  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/dri_02.jpeg" alt="Prima pagina" width="30%" height="30%" >
+</p>
