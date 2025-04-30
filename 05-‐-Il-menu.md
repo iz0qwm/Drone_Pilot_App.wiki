@@ -14,7 +14,7 @@ Nella schermata **Piloti attivi** sono presenti i piloti con UAS in volo, quindi
 
 ## ⚙️ Impostazioni
 
-La pagina delle **Impostazioni** viene descritta in un'altra sezione del manuale: [06 ‐ Impostazioni](06 ‐ Impostazioni).
+La pagina delle **Impostazioni** viene descritta in un'altra sezione del manuale: [Impostazioni](06 ‐ Impostazioni)
 <p align="center">
   <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/impostazioni_new.jpeg" alt="Prima pagina" width="30%" height="30%" >
 </p>
