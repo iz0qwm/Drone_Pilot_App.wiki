@@ -20,7 +20,9 @@ Il Remote ID può essere implementato tramite un modulo integrato nel drone o co
 
 **Tecnologie utilizzate**:
 
-I sistemi Remote ID possono utilizzare varie tecnologie di comunicazione, come Bluetooth Legacy, Bluetooth 5 Long Range, Wi-Fi NAN o Wi-Fi Beacon. 
+I sistemi Remote ID possono utilizzare varie tecnologie di comunicazione, come Bluetooth Legacy, Bluetooth 5 Long Range, Wi-Fi NaN (Wi-Fi Aware) o Wi-Fi Beacon. 
+
+Solitamente **i droni della DJI trasmettono in Wi-Fi Beacon e/o Wi-Fi NaN**, mentre **i beacon esterni** che si applicano sui droni come i [Dronetag](https://dronetag.com/) trasmettono **in Bluetooh**.
 
 ## ✅ Attivare la ricezione 
 
@@ -34,11 +36,19 @@ In questo modo i ricevitori che sono abilitati nel tuo telefono, inizieranno a c
 
 ## 🚁 Cosa si vede sulla mappa
 
-Sulla mappa si vedranno tutti i droni da te ricevuti e si traccerà la traiettoria finché la ricezione del tuo telefono ascolterà il DRI.
+Sulla mappa si vedranno tutti i droni ricevuti e si traccerà la traiettoria finché la ricezione del tuo telefono ascolterà il DRI.
 
-Se ci sarà un volo dello stesso drone dopo un'ora dal precedente, verrà considerato un secondo volo 
+Se ci sarà **un volo dello stesso drone dopo un'ora dal precedente**, **verrà considerato un secondo volo** e sull'ultimo punto del primo volo, apparirà l'icona del drone atterrato.
 
 <p align="center">
   <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/dri_01.jpeg" alt="Prima pagina" width="30%" height="30%" >
   <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/dri_02.jpeg" alt="Prima pagina" width="30%" height="30%" >
 </p>
+
+## ✨ Se i ricevitori non funzionano?
+
+Può succedere che per le limitazioni del sistema operativo, il tuo smartphone sebbene sia compatibile con il Wi-Fi Beacon, in realtà non riceva nulla.
+
+Devi quindi eseguire questi passi:
+
+- Attivare le opzioni sviluppatore: vai su Impostazioni -> Informazioni sul telefono -> cerca la voce Numero Build -> tappa 7 volte sopra
