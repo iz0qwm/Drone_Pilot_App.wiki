@@ -17,6 +17,6 @@ Una volta cambiata qualsiasi impostazione è necessario cliccare su **Salva Impo
 
 I **PMR 446**, sono una classe di ricetrasmettitori che operano nella banda UHF senza vincolo di concessione e/o tassa ministeriale (dal Luglio 2020). Questi apparati sono omologati (in Italia) solo se hanno una potenza massima di 0,5W ed operano in modalità analogica e/o digitale nel seguente range di frequenze:
 <p align="center">
-  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/frequenze-pmr446-hres_orig.png" alt="Prima pagina" width="30%" height="30%" >
+  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/frequenze-pmr446-hres_orig.png" alt="Prima pagina" >
 </p>
 
