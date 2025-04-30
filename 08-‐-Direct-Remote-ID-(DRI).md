@@ -69,7 +69,6 @@ Ti basterà collegarlo ad un powerbank e posizionarlo in un luogo alto.
 <p align="center">
   <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/ds100retail_ant_connectors.jpeg" alt="ds100 01" width="30%" height="30%" >
 <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/ds100retail_package.jpeg" alt="ds100 02" width="30%" height="30%" >
-[![Guarda il video su YouTube](https://img.youtube.com/vi/dSLGsIccyHY/0.jpg)](https://www.youtube.com/watch?v=dSLGsIccyHY)
 </p>
 
-
+[![Guarda il video su YouTube](https://img.youtube.com/vi/dSLGsIccyHY/0.jpg)](https://www.youtube.com/watch?v=dSLGsIccyHY)
