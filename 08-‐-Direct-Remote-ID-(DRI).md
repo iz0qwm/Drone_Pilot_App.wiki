@@ -6,9 +6,9 @@ Remote ID, o identificazione remota diretta (DRI), è un _sistema che permette a
 
 Ecco alcuni dettagli:
 
-**Obbligatorio**:
+**Obbligatorio o quasi**:
 
-Il Remote ID è obbligatorio per quasi tutti i droni che volano nella categoria Open o sotto dichiarazione della Categoria Specifica, secondo le nuove normative europee. 
+Il Remote ID è obbligatorio per quasi tutti i droni che volano nella categoria Open o sotto dichiarazione della Categoria Specifica, secondo le nuove normative europee. In particolare in Italia i droni con marcatura **C1,C2,C3,C5 e C6** sono **già dotati del DRI**. Per i **C0**, i **C4 e i droni senza marcatura di classe e gli autocostruiti** il **DRI non è obbligatorio**.
 
 **Informazioni trasmesse**:
 
@@ -22,4 +22,6 @@ Il Remote ID può essere implementato tramite un modulo integrato nel drone o co
 
 I sistemi Remote ID possono utilizzare varie tecnologie di comunicazione, come Bluetooth Legacy, Bluetooth 5 Long Range, Wi-Fi NAN o Wi-Fi Beacon. 
 
- 
+# ✅ Attivare la ricezione 
+
+Per attivare la ricezione del DRI devi andare su **Impostazioni** e **spostare lo switch** 
