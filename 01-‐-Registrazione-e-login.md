@@ -14,3 +14,8 @@ _I successivi login non necessiteranno pi&ugrave; dell&apos;inserimento di alcun
 <p align="center">
   <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/registrazione_new.jpeg" alt="Prima pagina" width="30%" height="30%" >
 </p>
+
+## 🔓 Logout
+
+Il **Logout** è importante tanto quanto il login perché chiude tutte le sessioni e ripulisce la cache.
+Certo, ci sono dei sistemi che controllano che nulla rimanga appeso ma se ti ricordi di premere sul tasto logout è meglio.
