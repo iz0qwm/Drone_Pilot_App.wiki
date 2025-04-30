@@ -1,9 +1,11 @@
 ## Situazione meteorologica
 
-Cliccando sul tasto **Previsioni meteo e GPS** si aprirà una schermata come quella che vedete qui sotto.
+Cliccando sul tasto **Meteo e GPS** si aprirà una schermata come quella che vedete qui sotto.
 <br><br>
-<img src="https://www.kwos.org/appoggio/droni/dronepilotapp/previsioni.jpeg" width="30%" height="30%">
+<img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/meteo_attuale_new.jpeg" width="30%" height="30%">
 <br>
+Non è possibile selezionare un altro luogo per le previsioni. Saranno disponibili solo quelle del luogo in cui vi trovate.
+
 Le informazioni meteorologiche vengono prelevate dal sito [MeteoBlue](https://www.meteoblue.com/)<br>
 Analizzando le condizioni meteorologiche del momento è possibile fornire degli **alert** per vento forte, pioggia imminente, tempo instabile, ecc.
 
