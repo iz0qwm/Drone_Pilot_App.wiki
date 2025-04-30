@@ -31,7 +31,7 @@ Per attivare la ricezione del DRI devi andare su **Impostazioni** e **spostare l
 In questo modo i ricevitori che sono abilitati nel tuo telefono, inizieranno a catturare il DRI dei droni intorno a te.
 
 <p align="center">
-  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/impostazioni_new.jpeg" alt="Prima pagina" width="40%" height="40%" >
+  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/impostazioni_new.jpeg" alt="Prima pagina" width="20%" height="20%" >
 </p>
 
 ## 🚁 Cosa si vede sulla mappa
@@ -41,8 +41,8 @@ Sulla mappa si vedranno tutti i droni ricevuti e si traccerà la traiettoria fin
 Se ci sarà **un volo dello stesso drone dopo un'ora dal precedente**, **verrà considerato un secondo volo** e sull'ultimo punto del primo volo, apparirà l'icona del drone atterrato.
 
 <p align="center">
-  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/dri_01.jpeg" alt="Prima pagina" width="40%" height="40%" >
-  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/dri_02.jpeg" alt="Prima pagina" width="40%" height="40%" >
+  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/dri_01.jpeg" alt="Prima pagina" width="20%" height="20%" >
+  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/dri_02.jpeg" alt="Prima pagina" width="20%" height="20%" >
 </p>
 
 ## ✨ Se i ricevitori non funzionano?
@@ -53,9 +53,9 @@ Devi quindi eseguire questi passi:
 
 - 🛠️ **Attivare le opzioni sviluppatore**: vai su Impostazioni ➡️ Informazioni sul telefono ➡️ cerca la voce Numero Build ➡️ tappa 7 volte sopra
 <p align="center">
-  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/sviluppatori_01.jpeg" alt="Prima pagina" width="50%" height="50%" >
+  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/sviluppatori_01.jpeg" alt="Prima pagina" width="30%" height="30%" >
 </p>
 - ⚙️ **NO Ricerca limitata del Wi-Fi** : disabilitare la ricerca limitata in Wi-Fi.
 <p align="center">
-  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/sviluppatori_02.jpeg" alt="Prima pagina" width="50%" height="50%" >
+  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/sviluppatori_02.jpeg" alt="Prima pagina" width="30%" height="30%" >
 </p>
