@@ -1,4 +1,4 @@
-## Situazione meteorologica
+## 🌤️ Situazione meteorologica
 
 Cliccando sul tasto **Meteo e GPS** si aprirà una schermata come quella che vedete qui sotto.
 
@@ -9,12 +9,14 @@ Cliccando sul tasto **Meteo e GPS** si aprirà una schermata come quella che ved
 Non è possibile selezionare un altro luogo per le previsioni. Saranno disponibili solo quelle del luogo in cui vi trovate.
 
 Le informazioni meteorologiche vengono prelevate dal sito [MeteoBlue](https://www.meteoblue.com/)<br>
+Le informazioni di Alba e tramonto sono prelevate dal sito [https://sunrise-sunset.org/](Sunrise Sunset)
+
 Analizzando le condizioni meteorologiche del momento è possibile fornire degli **alert** per vento forte, pioggia imminente, tempo instabile, ecc.
 
-## Previsioni meteorologiche
+## 📅 Previsioni meteorologiche
 Più in basso nella pagina, sono presenti i meteogrammi, dedicati alla zona in cui vi trovate, sempre prelevati dal sito MeteoBlue.<br>
 
-## Ricezione GPS
+## 📡 Ricezione GPS
 I nostri UAS stabilizzati, utilizzano un ricevitore GPS per rimanere stabili in aria e per percorrere la giusta traiettoria.<br>
 Per questo motivo, è importante sapere se la ricezione GPS nel luogo in cui vi trovate, è ottimale per farlo volare.<br><br>
 
