@@ -25,3 +25,8 @@ I sistemi Remote ID possono utilizzare varie tecnologie di comunicazione, come B
 # ✅ Attivare la ricezione 
 
 Per attivare la ricezione del DRI devi andare su **Impostazioni** e **spostare lo switch** 
+
+<p align="center">
+  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/impostazioni_new.jpeg" alt="Prima pagina" width="30%" height="30%" >
+</p>
+
