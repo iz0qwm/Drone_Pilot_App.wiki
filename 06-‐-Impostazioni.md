@@ -13,7 +13,7 @@ Questa sotto sezione di permetterà di:
 
 Una volta cambiata qualsiasi impostazione è necessario cliccare su **Salva Impostazioni**
 
-# Radio PMR446
+# 📻 Radio PMR446
 
 I **PMR 446**, sono una classe di ricetrasmettitori che operano nella banda UHF senza vincolo di concessione e/o tassa ministeriale (dal Luglio 2020). Questi apparati sono omologati (in Italia) solo se hanno una potenza massima di 0,5W ed operano in modalità analogica e/o digitale nel seguente range di frequenze:
 <p align="center">
