@@ -6,7 +6,7 @@ Cliccando sul tasto **Meteo e GPS** si aprirà una schermata come quella che ved
   <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/meteo_attuale_new.jpeg" alt="Prima pagina" width="30%" height="30%" >
 </p>
 
-Non è possibile selezionare un altro luogo per le previsioni. Saranno disponibili solo quelle del luogo in cui vi trovate.
+_Non è possibile selezionare un altro luogo per le previsioni. Saranno disponibili solo quelle del luogo in cui vi trovate._
 
 Le informazioni meteorologiche vengono prelevate dal sito [MeteoBlue](https://www.meteoblue.com/)<br>
 Le informazioni di Alba e tramonto sono prelevate dal sito [https://sunrise-sunset.org/](Sunrise Sunset)
