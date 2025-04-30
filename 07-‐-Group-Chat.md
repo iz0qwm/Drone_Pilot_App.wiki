@@ -1,6 +1,7 @@
 ## 💬 Group Chat (Chat di gruppo)
 
-Sulla pagina principale puoi leggere in alto a destra il numero di persone che si trovano nella Group Chat.
+La group chat è quella chat dove tutti parlano con tutti. Chi proviene dal Web si trova direttamente nella Group Chat, invece, chi è sulla App Android, 
+sulla pagina principale, può leggere in alto a destra, accanto alla voce **In chat** il numero di persone che si trovano nella Group Chat.
 <p align="center">
   <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/in_chat_new.jpeg" alt="In Chat" width="30%" height="30%" >
 </p>
