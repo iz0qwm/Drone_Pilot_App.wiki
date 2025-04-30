@@ -1,4 +1,4 @@
-## Group Chat (Chat di gruppo)
+## 💬 Group Chat (Chat di gruppo)
 
 <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/groupchat.jpeg" width="30%" height="30%">
 <br>
