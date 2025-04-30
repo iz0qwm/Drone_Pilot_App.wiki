@@ -59,3 +59,16 @@ Devi quindi eseguire questi passi:
 <p align="center">
   <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/sviluppatori_02.jpeg" alt="Prima pagina" width="30%" height="30%" >
 </p>
+
+## 🧩 Migliorare la ricezione
+
+Se vuoi migliorare la ricezione del tuo telefono, puoi comprare un [Bridge](https://dronescout.co/bridge/) che ti permetterà di fare da relay ai messaggi ricevuti dai droni.
+
+Ti basterà collegarlo ad un powerbank e posizionarlo in un luogo alto.
+
+<p align="center">
+  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/ds100retail_ant_connectors.jpeg" alt="ds100 01" width="30%" height="30%" >
+<img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/ds100retail_package.jpeg" alt="ds100 02" width="30%" height="30%" >
+</p>
+
+[![Guarda il video su YouTube](https://img.youtube.com/vi/ID_DEL_VIDEO/0.jpg)](https://www.youtube.com/watch?v=dSLGsIccyHY)
