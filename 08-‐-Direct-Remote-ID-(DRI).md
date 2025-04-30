@@ -51,4 +51,11 @@ Può succedere che per le limitazioni del sistema operativo, il tuo smartphone s
 
 Devi quindi eseguire questi passi:
 
-- Attivare le opzioni sviluppatore: vai su Impostazioni -> Informazioni sul telefono -> cerca la voce Numero Build -> tappa 7 volte sopra
+- 🛠️ **Attivare le opzioni sviluppatore**: vai su Impostazioni ➡️ Informazioni sul telefono ➡️ cerca la voce Numero Build ➡️ tappa 7 volte sopra
+<p align="center">
+  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/sviluppatori_01.jpeg" alt="Prima pagina" width="50%" height="50%" >
+</p>
+- ⚙️ ** NO Ricerca limitata del Wi-Fi**: disabilitare la ricerca limitata in Wi-Fi.
+<p align="center">
+  <img src="https://www.kwos.org/appoggio/droni/dronepilotapp/wiki/sviluppatori_02.jpeg" alt="Prima pagina" width="50%" height="50%" >
+</p>
