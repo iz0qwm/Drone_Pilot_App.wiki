@@ -6,19 +6,19 @@
 
 Per farti capire meglio, ti do qualche informazione in più:
 
-**Obbligatorio o quasi**:
+📌 **Obbligatorio o quasi**:
 
 Il Remote ID è obbligatorio per quasi tutti i droni che volano nella categoria Open o sotto dichiarazione della Categoria Specifica, secondo le nuove normative europee. In particolare in Italia i droni con marcatura **C1,C2,C3,C5 e C6** sono **già dotati del DRI**. Per i **C0**, i **C4 e i droni senza marcatura di classe e gli autocostruiti** il **DRI non è obbligatorio**.
 
-**Informazioni trasmesse**:
+📡 **Informazioni trasmesse**:
 
 Il drone trasmette il numero dell'operatore, la posizione geografica (latitudine e longitudine), la velocità e la rotta, e altre informazioni importanti. 
 
-**Come si implementa**:
+🧰 **Come si implementa**:
 
 Il Remote ID può essere implementato tramite un modulo integrato nel drone o come dispositivo esterno (Add-On). 
 
-**Tecnologie utilizzate**:
+💻 **Tecnologie utilizzate**:
 
 I sistemi Remote ID possono utilizzare varie tecnologie di comunicazione, come Bluetooth Legacy, Bluetooth 5 Long Range, Wi-Fi NaN (Wi-Fi Aware) o Wi-Fi Beacon. 
 
