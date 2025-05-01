@@ -62,7 +62,7 @@ Devi quindi eseguire questi passi:
 
 ## 🧩 Migliorare la ricezione
 
-Se vuoi migliorare la ricezione del tuo telefono, puoi comprare un [Bridge](https://dronescout.co/bridge/) che ti permetterà di fare da relay ai messaggi ricevuti dai droni.
+Se vuoi migliorare la ricezione del tuo telefono, puoi comprare un **[ds100 DroneScout Bridge retail with external RP-SMA antenna](https://dronescout.co/bridge/)** che ti permetterà di fare da relay ai messaggi ricevuti dai droni.
 
 Ti basterà collegarlo ad un powerbank e posizionarlo in un luogo alto.
 
