@@ -6,4 +6,4 @@
 
 ✈️ **DronePilotApp - Wiki**  
 📅 Aggiornato al 2025  
-📖 Powered by DronePilot Web App
+📖 A project of Community tutto sui droni by Raffaello
