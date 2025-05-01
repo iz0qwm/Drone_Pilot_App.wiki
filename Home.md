@@ -1,4 +1,4 @@
-# 📖 DronePilot App e Web App - Manuale Utente
+# 📖 Drone Pilot App e Web App - Manuale Utente
 
 Benvenuto nella documentazione ufficiale della **DronePilot App e Web App**!  
 Questa applicazione consente ai piloti di droni di:
