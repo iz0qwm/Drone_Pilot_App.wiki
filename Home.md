@@ -18,6 +18,11 @@ Questa applicazione consente ai piloti di droni di:
 - Account registrato su **DronePilotApp**
 - Permessi di **localizzazione** attivati, permessi di **notifica** attivati 
 
+E' probabile che il tuo telefono Android non ti faccia installare l'App.
+Devi disabilitare il **Google Play Protect**:
+
+_apri l'app Play Store, tocca l'icona del profilo in alto a destra, poi tocca "**_Play Protect Impostazioni_**" e disattiva l'opzione "_**Analizza le app con Play Protect**_". _
+
 ## 🚀 Come accedere
 
 Puoi scaricare l'App per Android da qui: https://github.com/iz0qwm/Drone_Pilot_App/releases
