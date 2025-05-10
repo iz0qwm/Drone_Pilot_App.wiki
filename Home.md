@@ -21,7 +21,7 @@ Questa applicazione consente ai piloti di droni di:
 E' probabile che il tuo telefono Android non ti faccia installare l'App.
 Devi disabilitare il **Google Play Protect**:
 
-_apri l'app Play Store, tocca l'icona del profilo in alto a destra, poi tocca "**_Play Protect Impostazioni_**" e disattiva l'opzione "_**Analizza le app con Play Protect**_". _
+_apri l'app Play Store, tocca l'icona del profilo in alto a destra, poi tocca "**_Play Protect Impostazioni_**" e disattiva l'opzione "_**Analizza le app con Play Protect**_" . _
 
 ## 🚀 Come accedere
 
