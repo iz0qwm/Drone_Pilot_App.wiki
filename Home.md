@@ -1,34 +1,17 @@
-# 📖 Drone Pilot App e Web App - Manuale Utente
+# 📚 Manuale aggiornato della Drone Pilot App
 
-Benvenuto nella documentazione ufficiale della **DronePilot App e Web App**!  
-Questa applicazione consente ai piloti di droni di:
-- 🗺️ Visualizzare la propria posizione e quella degli altri piloti
-- 🚁 Visualizzare e ricevere i droni rilevati tramite OpenDroneID
-- 💬 Inviare messaggi diretti tra piloti
-- 💬 Chattare in tempo reale in una stanza di gruppo
-- 🌦️ Consultare le condizioni meteo e delle costellazioni GNSS aggiornate
-- 📍 Inserire e consultare gli spot di volo
-- 📰 Leggere le ultime news nel mondo dei droni
+La documentazione ufficiale e aggiornata della **Drone Pilot App** è stata spostata qui:
 
-## ⚙️ Requisiti
+👉 **[https://iz0qwm.github.io/Drone_Pilot_App/](https://iz0qwm.github.io/Drone_Pilot_App/)**
 
-- Browser: **Chrome**, **Firefox**, **Safari** (ultime versioni)
-- Oppure **Android** se scarichi l'Apk
-- Connessione a Internet
-- Account registrato su **DronePilotApp**
-- Permessi di **localizzazione** attivati, permessi di **notifica** attivati 
+Troverai tutte le sezioni:
+- Come usare l'app Android 📱
+- Come visualizzare i droni in tempo reale 🛸
+- Chat, meteo, zone di volo, log di volo e molto altro
+- Guida per utenti e piloti
 
-E' probabile che il tuo telefono Android non ti faccia installare l'App.
-Devi disabilitare il **Google Play Protect**:
+---
 
-_apri l'app Play Store, tocca l'icona del profilo in alto a destra, poi tocca "**_Play Protect Impostazioni_**" e disattiva l'opzione "_**Analizza le app con Play Protect**_" . _
+🛠️ *Questa pagina non è più aggiornata. Ti invitiamo a consultare la nuova versione del manuale online.*
 
-## 🚀 Come accedere
-
-Puoi scaricare l'App per Android da qui: https://github.com/iz0qwm/Drone_Pilot_App/releases
-
-La Web App è accessibile tramite il browser all’indirizzo: https://tutto-sui-droni-community.web.app/
-
-
-
-
+Grazie per il tuo supporto!
